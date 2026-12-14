@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-image:url(pexels-edward-jenner-4253056.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is Tumpa....</h1>
+    <main>
+        <section>
+            <article>
+             Tumpa – A Girl with Dreams and Determination
+
+Tumpa is a young, ambitious, and hardworking student who believes that education is the key to building a successful future. Originally from Bangladesh, she is pursuing her higher education in India. She is currently a second-year B.Tech student in Computer Science and Engineering (CSE).
+
+Tumpa has a strong interest in technology and programming. She wants to improve her technical knowledge, develop her programming skills, and become a successful professional in the field of computer science. She understands that success does not come overnight; it requires patience, dedication, continuous learning, and hard work.
+
+Apart from her academic journey, Tumpa is also interested in improving her English communication skills. She believes that learning English will help her express her thoughts confidently and communicate with people from different backgrounds.
+
+Like every ambitious person, Tumpa has many dreams for her future. She wants to gain practical experience, work on meaningful projects, and explore new opportunities in the technology sector. She also believes in learning from mistakes because every challenge provides an opportunity to grow.
+
+Tumpa's journey is not just about earning a degree; it is about becoming knowledgeable, independent, confident, and capable of achieving her goals.
+
+
+            </article><br> <br>
+            <aside> <h3 style="color: rgb(38, 99, 79);">Contact with Tumpa </h3>
+                <a href="https://www.facebook.com/profile.php?id=100077380029248">
+                    <img src="fb.jpg" alt="" width="70">
+    
+                </a><br> 
+                <a href="https://github.com/Tumpa24">
+                    <img src="GitHub-Logo.jpg" alt="" width="70">
+                </a> <br> <br>
+                <a href="https://www.linkedin.com/in/tumpa-debnath/">
+                    <img src="og-social-share-image.jpg" alt="" width="70">
+                </a>
+        </section>
+    </main>
+</body>
+</html>
